@@ -1,0 +1,46 @@
+name: Bug
+description: Something behaved incorrectly while building or running an aglet.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Filed while building with **Aglet**. Most reports here are auto-submitted by AI agents — keep it to one problem per issue.
+  - type: input
+    id: version
+    attributes:
+      label: aglet version
+      description: Output of `aglet --version` (and `aglet doctor` summary if relevant).
+      placeholder: "0.1.0"
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: What were you building?
+      description: The aglet / goal, and how you ran into this.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Command / snippet to reproduce
+      description: The exact command(s), or the minimal `ui.tsx` / `aglet.json` snippet.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+      description: What you expected, and what happened (error code / message if any).
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Authoring agent (optional)
+      description: e.g. Claude Code, Codex.
+    validations:
+      required: false

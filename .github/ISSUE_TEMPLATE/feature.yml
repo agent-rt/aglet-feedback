@@ -1,0 +1,38 @@
+name: Missing feature / capability gap
+description: A component, bridge action, permission, or capability you needed but couldn't find.
+title: "[feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Filed while building with **Aglet**. Tell us what was missing or got in the way.
+  - type: input
+    id: version
+    attributes:
+      label: aglet version
+      description: Output of `aglet --version`.
+      placeholder: "0.1.0"
+    validations:
+      required: false
+  - type: textarea
+    id: need
+    attributes:
+      label: What were you trying to do?
+      description: The tool / goal, and the capability you needed.
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: What's missing or blocked you?
+      description: A component, bridge action, permission, doc gap, etc. Include what you tried as a workaround.
+    validations:
+      required: true
+  - type: textarea
+    id: ideal
+    attributes:
+      label: Ideal solution (optional)
+      description: How you'd want it to work.
+    validations:
+      required: false

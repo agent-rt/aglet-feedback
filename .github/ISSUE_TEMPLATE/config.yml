@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Authoring reference
+    url: https://github.com/aglet-dev/aglet
+    about: "Run `aglet agents-md` for the full guide to building aglets."
+  - name: Aglet website
+    url: https://aglet.dev
+    about: Download the app and get started.
